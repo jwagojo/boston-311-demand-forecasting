@@ -1,0 +1,5 @@
+run_id,split,approach,model,n_rows,mae,rmse,mean_signed_error,fraction_underpredicted
+baseline_persistence,validation,baseline,persistence,315,60.46666666666667,81.96079202015699,0.1111111111111111,0.5015873015873016
+baseline_persistence,test,baseline,persistence,156,60.26923076923077,79.37972679243124,0.7307692307692307,0.4935897435897436
+baseline_four_week_mean,validation,baseline,four_week_mean,315,55.57063492063492,77.81793846934681,0.6642857142857143,0.4444444444444444
+baseline_four_week_mean,test,baseline,four_week_mean,156,55.77403846153846,73.5658691198505,0.6266025641025641,0.42948717948717946

@@ -12,7 +12,6 @@ case_types = {
 }
 
 excluded_columns = {
-    "case_enquiry_id",
     "sla_target_dt",
     "on_time",
     "case_status",
@@ -53,7 +52,7 @@ with (data_folder / "pothole_repair.csv").open("w", encoding="utf-8", newline=""
                 elif columns != header:
                     raise ValueError(f"Unexpected CSV header in {path.name}")
                 for row in rows:
-                    if row[type_column] in case_types and row[location_column].strip():
+                    if row[type_column] in case_types:
                         ward = re.fullmatch(r"(?:[A-Za-z]+\s+)*([0-9]+)", row[ward_column].strip())
                         if ward:
                             row[ward_column] = f"{int(ward[1]):02d}"
