@@ -6,16 +6,17 @@
 # held-out result is the 2025 test year (src.evaluate).
 #
 # Steps
-# 1. Read the legacy 2026 export plus the last days of the 2025 archive (2025-12-29 .. 12-31, which
+# 1. Read the legacy 2026 zip plus the last days of the 2025 archive (2025-12-29 .. 12-31, which
 #    fall after the panel end), and clean them with the same rules as src.prepare_data.
 # 2. Cutoff: the first local date a matching service (C.NEW_SYSTEM_SERVICE_NAMES) appears in the
-#    NEW SYSTEM export. Only weeks that end before that date are scored.
+#    new-system zip. Only weeks that end before that date are scored.
 # 3. Extend the weekly panel past 2025 and build the same causal features as src.build_features.
 # 4. Score the saved Approach A/B models and both baselines on the 2026 weeks. Nothing is refit.
 # 5. Volume check: mean weekly requests per month in 2026 vs. the same months in
 #    C.VOLUME_REFERENCE_YEARS, to flag drops caused by the migration rather than by demand.
 #
-# Reads   data/raw/2026.csv, data/raw/new_system.csv, data/lagan_311_open_data_2025_rvsd3.csv.zip
+# Reads   data/311ServiceRequests-2026.csv.zip, data/311ServiceRequests-2026NewRequest.csv.zip,
+#         data/lagan_311_open_data_2025_rvsd3.csv.zip
 #         data/processed/weekly_counts.csv, data/processed/features.csv, models/
 # Writes  reports/predictions/eval_2026_predictions.csv
 #         reports/metrics/eval_2026_metrics.csv, eval_2026_by_category.csv,
@@ -41,32 +42,41 @@ from .metrics import RUN_COLUMNS, citywide_weekly_totals, score
 
 SPLIT = "2026_legacy"
 SCORE_START = pd.Timestamp(C.PANEL_END_EXCLUSIVE)  # first Monday after the panel: 2025-12-29
+LEGACY_2026_PATH = C.ARCHIVE_DIR / "311ServiceRequests-2026.csv.zip"
+NEW_SYSTEM_PATH = C.ARCHIVE_DIR / "311ServiceRequests-2026NewRequest.csv.zip"
 
 
 # ----------------------------------------------------------------------------
 # Raw inputs
 # ----------------------------------------------------------------------------
+def read_zip_columns(path, columns: list[str]) -> pd.DataFrame:
+    # Read the single CSV inside a zip, ignoring the __MACOSX entry.
+    if not path.exists():
+        raise FileNotFoundError(f"{P.rel(path)} not found.")
+    with P.ZipFile(path) as archive:
+        member = P.csv_member_of(archive, path)
+        with archive.open(member) as handle:
+            header = pd.read_csv(handle, nrows=0, encoding="utf-8-sig").columns.tolist()
+        missing = [column for column in columns if column not in header]
+        if missing:
+            raise ValueError(f"{P.rel(path)} ({member}) is missing required columns: {missing}")
+        with archive.open(member) as handle:
+            return pd.read_csv(
+                handle, usecols=columns, dtype=str, keep_default_na=False, encoding="utf-8-sig"
+            )
+
+
 def read_legacy_2026() -> pd.DataFrame:
-    if not C.LEGACY_2026_PATH.exists():
-        raise FileNotFoundError(f"{P.rel(C.LEGACY_2026_PATH)} not found. Download the 2026 export into data/raw/.")
-    header = pd.read_csv(C.LEGACY_2026_PATH, nrows=0, encoding="utf-8-sig").columns.tolist()
-    missing = [column for column in C.REQUIRED_COLUMNS if column not in header]
-    if missing:
-        raise ValueError(f"{P.rel(C.LEGACY_2026_PATH)} is missing required columns: {missing}")
-    return pd.read_csv(
-        C.LEGACY_2026_PATH, usecols=C.REQUIRED_COLUMNS, dtype=str, keep_default_na=False, encoding="utf-8-sig"
-    )
+    return read_zip_columns(LEGACY_2026_PATH, C.REQUIRED_COLUMNS)
 
 
 def new_system_cutoff() -> pd.Timestamp:
     # First local calendar date any matching service appears in the new system.
-    if not C.NEW_SYSTEM_PATH.exists():
-        raise FileNotFoundError(f"{P.rel(C.NEW_SYSTEM_PATH)} not found. Download the NEW SYSTEM export into data/raw/.")
-    frame = pd.read_csv(C.NEW_SYSTEM_PATH, usecols=["service_name", "open_date"], dtype=str, keep_default_na=False)
+    frame = read_zip_columns(NEW_SYSTEM_PATH, ["service_name", "open_date"])
     names = frame["service_name"].str.strip()
     hits = frame.loc[names.isin(C.NEW_SYSTEM_SERVICE_NAMES.values()), "open_date"]
     if hits.empty:
-        raise ValueError(f"No {list(C.NEW_SYSTEM_SERVICE_NAMES.values())} rows in {P.rel(C.NEW_SYSTEM_PATH)}")
+        raise ValueError(f"No {list(C.NEW_SYSTEM_SERVICE_NAMES.values())} rows in {P.rel(NEW_SYSTEM_PATH)}")
     # New-system timestamps carry a UTC offset ("+00"); convert to Boston wall-clock time.
     local = pd.to_datetime(hits, utc=True, format="ISO8601", errors="coerce").dt.tz_convert(C.TIMEZONE)
     return local.min().tz_localize(None).normalize()
@@ -226,7 +236,7 @@ def main() -> int:
         print(f"New system first shows a matching service on {cutoff.date()}; scoring weeks "
               f"{SCORE_START.date()} .. {last_monday.date()}")
 
-        print(f"Reading {P.rel(C.SOURCE_FILES[2025])} (late-December days) and {P.rel(C.LEGACY_2026_PATH)} ...")
+        print(f"Reading {P.rel(C.SOURCE_FILES[2025])} (late-December days) and {P.rel(LEGACY_2026_PATH)} ...")
         _, frame_2025, _ = P.read_annual_file(2025, C.SOURCE_FILES[2025])
         raw = pd.concat([frame_2025, read_legacy_2026()], ignore_index=True)
         requests = clean(raw)

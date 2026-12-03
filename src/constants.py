@@ -60,10 +60,11 @@ TEST_METRICS_BY_NEIGHBORHOOD_PATH = METRICS_DIR / "test_metrics_by_neighborhood.
 TEST_METRICS_CITYWIDE_PATH = METRICS_DIR / "test_metrics_citywide.csv"
 TEST_COMPARISON_PATH = METRICS_DIR / "test_comparison.csv"
 
-# Extra check on 2026 legacy-system records (src.evaluate_2026). The raw exports are not
-# tracked in Git; download them from SOURCE_URL into data/raw/.
-LEGACY_2026_PATH = REPO_ROOT / "data" / "raw" / "2026.csv"
-NEW_SYSTEM_PATH = REPO_ROOT / "data" / "raw" / "new_system.csv"
+# Extra check on 2026 legacy-system records (src.evaluate_2026).
+# The legacy zip matches the yearly archives. The other zip is the new 311 system
+# and is used only to find the date our categories leave the legacy system.
+LEGACY_2026_PATH = ARCHIVE_DIR / "311ServiceRequests-2026.csv.zip"
+NEW_SYSTEM_PATH = ARCHIVE_DIR / "311ServiceRequests-2026NewRequest.csv.zip"
 # New-system service names that continue our categories. Street cleaning has no clean match.
 NEW_SYSTEM_SERVICE_NAMES = {
     "pothole_repair": "Pothole",

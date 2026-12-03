@@ -2,9 +2,9 @@ run_id,split,approach,model,category,n_rows,mae,rmse,mean_signed_error,fraction_
 A_linear_regression_01,validation,A_neighborhood,linear_regression,missed_waste_collection,1785,4.806756646885403,7.358219357695548,-0.06804639279737551,0.4257703081232493
 A_linear_regression_01,validation,A_neighborhood,linear_regression,pothole_repair,1785,5.883252012315418,9.14133787270929,0.5408560676770516,0.37142857142857144
 A_linear_regression_01,validation,A_neighborhood,linear_regression,street_cleaning,1785,6.526507050393942,10.052346300670346,-1.966622092198722,0.5277310924369748
-A_random_forest_09,validation,A_neighborhood,random_forest,missed_waste_collection,1785,4.7371922640300035,7.0934864678285665,0.2582414247335472,0.41680672268907565
+A_random_forest_09,validation,A_neighborhood,random_forest,missed_waste_collection,1785,4.7371922640300035,7.0934864678285665,0.25824142473354716,0.41680672268907565
 A_random_forest_09,validation,A_neighborhood,random_forest,pothole_repair,1785,5.8226785041354265,9.178621902297047,0.5343687761790112,0.3753501400560224
-A_random_forest_09,validation,A_neighborhood,random_forest,street_cleaning,1785,6.408086860580975,9.870379411480267,-1.158645401433352,0.48739495798319327
+A_random_forest_09,validation,A_neighborhood,random_forest,street_cleaning,1785,6.408086860580975,9.870379411480267,-1.1586454014333523,0.48739495798319327
 A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,missed_waste_collection,1785,4.779688343810547,7.125070249098213,0.2866528675011206,0.41400560224089633
 A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,pothole_repair,1785,5.818245708956549,9.05537607484503,0.6310571682860242,0.37703081232492996
 A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,street_cleaning,1785,6.526706857141784,10.304993062190876,-1.566627431398684,0.511484593837535

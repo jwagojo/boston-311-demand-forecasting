@@ -16,23 +16,23 @@ A_linear_regression_01,validation,A_neighborhood,linear_regression,Roxbury,315,8
 A_linear_regression_01,validation,A_neighborhood,linear_regression,South Boston / South Boston Waterfront,315,6.078904535624838,9.635726046977235,-1.0093492587763224,0.44126984126984126
 A_linear_regression_01,validation,A_neighborhood,linear_regression,South End,315,6.410749756924362,9.626117684394478,-2.4921355127791465,0.5111111111111111
 A_linear_regression_01,validation,A_neighborhood,linear_regression,West Roxbury,315,4.9277128299349044,6.2713999220408665,0.9856255022721553,0.3682539682539683
-A_random_forest_09,validation,A_neighborhood,random_forest,Allston / Brighton,315,6.878516782678641,9.83138452717046,-1.849677832147814,0.5555555555555556
-A_random_forest_09,validation,A_neighborhood,random_forest,Back Bay,315,4.8689343975483315,7.26154382337997,0.09915671967075468,0.44126984126984126
-A_random_forest_09,validation,A_neighborhood,random_forest,Beacon Hill,315,3.961125302330601,5.4750692735238715,0.6782851494852296,0.3873015873015873
-A_random_forest_09,validation,A_neighborhood,random_forest,Charlestown,315,3.370207071442128,4.484247597729054,0.8015954661626137,0.34285714285714286
-A_random_forest_09,validation,A_neighborhood,random_forest,Dorchester,315,12.551346209980366,17.090705796557664,-1.6794687392676397,0.5015873015873016
-A_random_forest_09,validation,A_neighborhood,random_forest,Downtown / Financial District,315,4.573077266302313,6.6695202969932375,0.09105609305032995,0.3968253968253968
-A_random_forest_09,validation,A_neighborhood,random_forest,East Boston,315,7.879362973289,12.985365631110271,0.20648418386705483,0.4158730158730159
-A_random_forest_09,validation,A_neighborhood,random_forest,Fenway / Kenmore / Audubon Circle / Longwood,315,2.949163537215954,4.151443057410623,0.9882222750169264,0.2920634920634921
-A_random_forest_09,validation,A_neighborhood,random_forest,Greater Mattapan,315,5.298018516568895,7.11453427694896,0.10077739323463238,0.44126984126984126
-A_random_forest_09,validation,A_neighborhood,random_forest,Hyde Park,315,5.684019227761651,7.897253472276187,0.431192248634559,0.4031746031746032
-A_random_forest_09,validation,A_neighborhood,random_forest,Jamaica Plain,315,5.70092465208966,7.450495838727612,-0.2242503915864459,0.4666666666666667
-A_random_forest_09,validation,A_neighborhood,random_forest,Mission Hill,315,2.77462954788053,3.97666824747922,1.02798474888242,0.30158730158730157
+A_random_forest_09,validation,A_neighborhood,random_forest,Allston / Brighton,315,6.878516782678641,9.83138452717046,-1.8496778321478136,0.5555555555555556
+A_random_forest_09,validation,A_neighborhood,random_forest,Back Bay,315,4.868934397548331,7.26154382337997,0.09915671967075462,0.44126984126984126
+A_random_forest_09,validation,A_neighborhood,random_forest,Beacon Hill,315,3.961125302330601,5.4750692735238715,0.6782851494852294,0.3873015873015873
+A_random_forest_09,validation,A_neighborhood,random_forest,Charlestown,315,3.370207071442128,4.484247597729055,0.8015954661626138,0.34285714285714286
+A_random_forest_09,validation,A_neighborhood,random_forest,Dorchester,315,12.551346209980368,17.090705796557664,-1.6794687392676408,0.5015873015873016
+A_random_forest_09,validation,A_neighborhood,random_forest,Downtown / Financial District,315,4.573077266302313,6.6695202969932375,0.09105609305032997,0.3968253968253968
+A_random_forest_09,validation,A_neighborhood,random_forest,East Boston,315,7.879362973289,12.985365631110271,0.2064841838670551,0.4158730158730159
+A_random_forest_09,validation,A_neighborhood,random_forest,Fenway / Kenmore / Audubon Circle / Longwood,315,2.949163537215954,4.151443057410623,0.9882222750169266,0.2920634920634921
+A_random_forest_09,validation,A_neighborhood,random_forest,Greater Mattapan,315,5.298018516568894,7.11453427694896,0.10077739323463226,0.44126984126984126
+A_random_forest_09,validation,A_neighborhood,random_forest,Hyde Park,315,5.68401922776165,7.897253472276187,0.4311922486345589,0.4031746031746032
+A_random_forest_09,validation,A_neighborhood,random_forest,Jamaica Plain,315,5.70092465208966,7.450495838727611,-0.2242503915864458,0.4666666666666667
+A_random_forest_09,validation,A_neighborhood,random_forest,Mission Hill,315,2.77462954788053,3.97666824747922,1.0279847488824203,0.30158730158730157
 A_random_forest_09,validation,A_neighborhood,random_forest,Roslindale,315,4.608642812628994,5.952575324379063,0.5264422947440932,0.4222222222222222
-A_random_forest_09,validation,A_neighborhood,random_forest,Roxbury,315,8.405625815593984,13.122419296415814,-1.8986899925833183,0.5047619047619047
-A_random_forest_09,validation,A_neighborhood,random_forest,South Boston / South Boston Waterfront,315,5.764625074303381,9.035236578186755,-0.45317235230718333,0.48253968253968255
+A_random_forest_09,validation,A_neighborhood,random_forest,Roxbury,315,8.405625815593984,13.122419296415814,-1.8986899925833187,0.5047619047619047
+A_random_forest_09,validation,A_neighborhood,random_forest,South Boston / South Boston Waterfront,315,5.764625074303381,9.035236578186755,-0.453172352307183,0.48253968253968255
 A_random_forest_09,validation,A_neighborhood,random_forest,South End,315,6.176398159156504,9.000821465755111,-1.4659323925688883,0.4793650793650794
-A_random_forest_09,validation,A_neighborhood,random_forest,West Roxbury,315,4.7071425494586965,6.173841327821163,0.5457956580948458,0.4158730158730159
+A_random_forest_09,validation,A_neighborhood,random_forest,West Roxbury,315,4.7071425494586965,6.173841327821163,0.5457956580948455,0.4158730158730159
 A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Allston / Brighton,315,6.925721495478727,9.894169198799169,-1.505550445984994,0.5492063492063493
 A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Back Bay,315,4.870923643837151,7.124483617860476,0.09679916017471193,0.43492063492063493
 A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Beacon Hill,315,3.880529990229404,5.286849179705135,0.09324560266547617,0.4444444444444444

@@ -1,4 +1,4 @@
 run_id,split,approach,model,is_baseline,n_rows,mae,rmse,mean_signed_error,fraction_underpredicted,mae_improvement_vs_persistence_pct,mae_improvement_vs_four_week_mean_pct
 B_linear_regression_01,validation,B_citywide_allocation,linear_regression,False,5355,6.547067748908408,10.011576319824037,-0.425169054773856,0.4341736694677871,2.7663205607662134,-11.246294398440515
-B_random_forest_04,validation,B_citywide_allocation,random_forest,False,5355,6.4830489924296195,10.001274391254725,-0.5178306040053422,0.43492063492063493,3.717094171837335,-10.158502167873047
+B_random_forest_04,validation,B_citywide_allocation,random_forest,False,5355,6.4830489924296195,10.001274391254725,-0.5178306040053421,0.43492063492063493,3.717094171837335,-10.158502167873047
 B_gradient_boosting_08,validation,B_citywide_allocation,gradient_boosting,False,5355,6.457704946706528,9.97702145871854,-0.6166893142921831,0.4440709617180205,4.093490890497111,-9.727861875166642
