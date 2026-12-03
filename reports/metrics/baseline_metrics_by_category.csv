@@ -1,0 +1,13 @@
+run_id,split,approach,model,category,n_rows,mae,rmse,mean_signed_error,fraction_underpredicted
+baseline_persistence,validation,baseline,persistence,missed_waste_collection,1785,5.998879551820728,9.644086445140594,-0.032492997198879554,0.4515406162464986
+baseline_persistence,test,baseline,persistence,missed_waste_collection,884,5.851809954751131,8.586332926352899,0.09841628959276018,0.4321266968325792
+baseline_persistence,validation,baseline,persistence,pothole_repair,1785,6.710924369747899,10.94327108650924,0.04873949579831933,0.4459383753501401
+baseline_persistence,test,baseline,persistence,pothole_repair,884,6.080316742081448,9.684327498335785,0.016968325791855202,0.45248868778280543
+baseline_persistence,validation,baseline,persistence,street_cleaning,1785,7.490196078431373,10.965849713723857,0.0033613445378151263,0.4661064425770308
+baseline_persistence,test,baseline,persistence,street_cleaning,884,7.567873303167421,11.019727271592137,0.013574660633484163,0.4638009049773756
+baseline_four_week_mean,validation,baseline,four_week_mean,missed_waste_collection,1785,4.86610644257703,7.459277869239905,0.07955182072829131,0.4448179271708683
+baseline_four_week_mean,test,baseline,four_week_mean,missed_waste_collection,884,4.554581447963801,6.589978293896509,0.09134615384615384,0.4332579185520362
+baseline_four_week_mean,validation,baseline,four_week_mean,pothole_repair,1785,6.046778711484594,9.587927896294268,0.08067226890756303,0.4196078431372549
+baseline_four_week_mean,test,baseline,four_week_mean,pothole_repair,884,5.346719457013575,8.028917616936141,0.0418552036199095,0.4309954751131222
+baseline_four_week_mean,validation,baseline,four_week_mean,street_cleaning,1785,6.742717086834734,10.129834668945396,-0.04299719887955182,0.47619047619047616
+baseline_four_week_mean,test,baseline,four_week_mean,street_cleaning,884,6.8150452488687785,10.062151317698989,-0.02262443438914027,0.45248868778280543

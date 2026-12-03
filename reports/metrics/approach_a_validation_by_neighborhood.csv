@@ -1,0 +1,52 @@
+run_id,split,approach,model,neighborhood,n_rows,mae,rmse,mean_signed_error,fraction_underpredicted
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Allston / Brighton,315,7.032055246950873,9.91975752281186,-1.9598738751536666,0.5619047619047619
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Back Bay,315,4.822255398710772,7.110273712215806,-0.6337722963333637,0.4634920634920635
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Beacon Hill,315,3.8283956837261015,5.305866277185669,-0.6446987935853543,0.4984126984126984
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Charlestown,315,3.182885272445113,4.425535645004004,-0.05978534265079053,0.42857142857142855
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Dorchester,315,12.68901548406725,17.44881826466075,-1.5160841537625134,0.4380952380952381
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Downtown / Financial District,315,4.588992419808832,6.5709074501431495,-0.019110260021382025,0.4095238095238095
+A_linear_regression_01,validation,A_neighborhood,linear_regression,East Boston,315,8.192112023767825,13.081952323225764,-0.10781810625540796,0.38095238095238093
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Fenway / Kenmore / Audubon Circle / Longwood,315,2.769257523887183,4.127749606833597,0.06593142888332791,0.3873015873015873
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Greater Mattapan,315,5.451077291988459,7.330633915640043,-0.6097293271643294,0.473015873015873
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Hyde Park,315,5.8112818851360855,7.904471996436704,0.3279287790460346,0.4253968253968254
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Jamaica Plain,315,6.000749677253173,7.741231662980598,0.062249024263290334,0.43492063492063493
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Mission Hill,315,2.4648764337227447,3.4094032822735034,0.25443245258554825,0.37142857142857144
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Roslindale,315,4.690782412047062,6.044565511824757,0.07573856658322405,0.4634920634920635
+A_linear_regression_01,validation,A_neighborhood,linear_regression,Roxbury,315,8.619151811708075,13.088231150156634,-1.1844858586258966,0.4507936507936508
+A_linear_regression_01,validation,A_neighborhood,linear_regression,South Boston / South Boston Waterfront,315,6.078904535624838,9.635726046977235,-1.0093492587763224,0.44126984126984126
+A_linear_regression_01,validation,A_neighborhood,linear_regression,South End,315,6.410749756924362,9.626117684394478,-2.4921355127791465,0.5111111111111111
+A_linear_regression_01,validation,A_neighborhood,linear_regression,West Roxbury,315,4.9277128299349044,6.2713999220408665,0.9856255022721553,0.3682539682539683
+A_random_forest_09,validation,A_neighborhood,random_forest,Allston / Brighton,315,6.878516782678641,9.83138452717046,-1.8496778321478136,0.5555555555555556
+A_random_forest_09,validation,A_neighborhood,random_forest,Back Bay,315,4.868934397548331,7.26154382337997,0.09915671967075462,0.44126984126984126
+A_random_forest_09,validation,A_neighborhood,random_forest,Beacon Hill,315,3.961125302330601,5.4750692735238715,0.6782851494852294,0.3873015873015873
+A_random_forest_09,validation,A_neighborhood,random_forest,Charlestown,315,3.370207071442128,4.484247597729055,0.8015954661626138,0.34285714285714286
+A_random_forest_09,validation,A_neighborhood,random_forest,Dorchester,315,12.551346209980368,17.090705796557664,-1.6794687392676408,0.5015873015873016
+A_random_forest_09,validation,A_neighborhood,random_forest,Downtown / Financial District,315,4.573077266302313,6.6695202969932375,0.09105609305032997,0.3968253968253968
+A_random_forest_09,validation,A_neighborhood,random_forest,East Boston,315,7.879362973289,12.985365631110271,0.2064841838670551,0.4158730158730159
+A_random_forest_09,validation,A_neighborhood,random_forest,Fenway / Kenmore / Audubon Circle / Longwood,315,2.949163537215954,4.151443057410623,0.9882222750169266,0.2920634920634921
+A_random_forest_09,validation,A_neighborhood,random_forest,Greater Mattapan,315,5.298018516568894,7.11453427694896,0.10077739323463226,0.44126984126984126
+A_random_forest_09,validation,A_neighborhood,random_forest,Hyde Park,315,5.68401922776165,7.897253472276187,0.4311922486345589,0.4031746031746032
+A_random_forest_09,validation,A_neighborhood,random_forest,Jamaica Plain,315,5.70092465208966,7.450495838727611,-0.2242503915864458,0.4666666666666667
+A_random_forest_09,validation,A_neighborhood,random_forest,Mission Hill,315,2.77462954788053,3.97666824747922,1.0279847488824203,0.30158730158730157
+A_random_forest_09,validation,A_neighborhood,random_forest,Roslindale,315,4.608642812628994,5.952575324379063,0.5264422947440932,0.4222222222222222
+A_random_forest_09,validation,A_neighborhood,random_forest,Roxbury,315,8.405625815593984,13.122419296415814,-1.8986899925833187,0.5047619047619047
+A_random_forest_09,validation,A_neighborhood,random_forest,South Boston / South Boston Waterfront,315,5.764625074303381,9.035236578186755,-0.453172352307183,0.48253968253968255
+A_random_forest_09,validation,A_neighborhood,random_forest,South End,315,6.176398159156504,9.000821465755111,-1.4659323925688883,0.4793650793650794
+A_random_forest_09,validation,A_neighborhood,random_forest,West Roxbury,315,4.7071425494586965,6.173841327821163,0.5457956580948455,0.4158730158730159
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Allston / Brighton,315,6.925721495478727,9.894169198799169,-1.505550445984994,0.5492063492063493
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Back Bay,315,4.870923643837151,7.124483617860476,0.09679916017471193,0.43492063492063493
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Beacon Hill,315,3.880529990229404,5.286849179705135,0.09324560266547617,0.4444444444444444
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Charlestown,315,3.2834400647033153,4.441673231702745,0.3967824380387317,0.4126984126984127
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Dorchester,315,12.589183091412664,17.254017121816652,-1.4875702162847886,0.4793650793650794
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Downtown / Financial District,315,4.597620717893773,6.556444362918548,0.22920210642406344,0.3968253968253968
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,East Boston,315,7.832410572168426,12.786119952806695,-0.21991071967726508,0.4095238095238095
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Fenway / Kenmore / Audubon Circle / Longwood,315,2.8593272478254677,4.1039460461614725,0.5212916868374536,0.33650793650793653
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Greater Mattapan,315,5.406753766344439,7.2534902090605895,0.1290240378081195,0.45396825396825397
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Hyde Park,315,5.762990728869413,7.887264033014175,0.1839396192269296,0.43492063492063493
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Jamaica Plain,315,5.843547954466238,7.626962547657671,-0.07850641554719003,0.4507936507936508
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Mission Hill,315,2.6071468314348336,3.5550461362604433,0.6698553283507245,0.32063492063492066
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Roslindale,315,4.804177731711064,6.131696513727389,0.6876784720339666,0.41904761904761906
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,Roxbury,315,8.901068998166023,14.15497800707897,-1.4696421274046212,0.45714285714285713
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,South Boston / South Boston Waterfront,315,5.842636572392838,9.268450348310273,-0.7982052388821407,0.473015873015873
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,South End,315,6.357102557137122,9.4719485667848,-1.7377139220893372,0.48253968253968255
+A_gradient_boosting_08,validation,A_neighborhood,gradient_boosting,West Roxbury,315,4.675049858746091,6.127112335623108,0.6120820591781032,0.4253968253968254

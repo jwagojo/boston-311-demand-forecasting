@@ -1,0 +1,312 @@
+{
+  "environment": {
+    "python": "3.15.0",
+    "packages": {
+      "pandas": "3.1.1",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    },
+    "seed": 42
+  },
+  "input": {
+    "features_csv": "data/processed/features.csv",
+    "sha256": "735bf6ea92bd02e0ed1e03adaceeef624728fd1a48ed61b29543c9969ace3902"
+  },
+  "feature_schema": {
+    "categorical": [
+      "neighborhood",
+      "category"
+    ],
+    "numeric": [
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_4",
+      "rolling_mean_2",
+      "rolling_mean_4",
+      "change_1",
+      "month_sin",
+      "month_cos",
+      "week_of_year_sin",
+      "week_of_year_cos"
+    ],
+    "neighborhood_vocabulary": [
+      "Allston / Brighton",
+      "Back Bay",
+      "Beacon Hill",
+      "Charlestown",
+      "Dorchester",
+      "Downtown / Financial District",
+      "East Boston",
+      "Fenway / Kenmore / Audubon Circle / Longwood",
+      "Greater Mattapan",
+      "Hyde Park",
+      "Jamaica Plain",
+      "Mission Hill",
+      "Roslindale",
+      "Roxbury",
+      "South Boston / South Boston Waterfront",
+      "South End",
+      "West Roxbury"
+    ],
+    "category_vocabulary": [
+      "pothole_repair",
+      "street_cleaning",
+      "missed_waste_collection"
+    ],
+    "forbidden_predictors": [
+      "closed_dt",
+      "sla_target_dt",
+      "closure_reason",
+      "case_status",
+      "on_time"
+    ]
+  },
+  "clipping_policy": "negative predictions clipped to 0; raw predictions are preserved; never clipped to a held-out maximum",
+  "approach_a": {
+    "approach": "A_neighborhood",
+    "selection_metric": "mae",
+    "validation_stage_fit": {
+      "split": "train",
+      "first_week": "2011-08-01",
+      "last_week": "2022-12-19",
+      "rows": 30345
+    },
+    "validation_stage_score": {
+      "split": "validation",
+      "first_week": "2022-12-26",
+      "last_week": "2024-12-23",
+      "rows": 5355
+    },
+    "configurations_tried": 18,
+    "champion": {
+      "run_id": "A_random_forest_09",
+      "family": "random_forest",
+      "validation_mae": 5.655985876248802
+    },
+    "selected": {
+      "linear_regression": {
+        "run_id": "A_linear_regression_01",
+        "params": {},
+        "validation_mae": 5.738838569864921,
+        "validation_rmse": 8.921082078753964,
+        "model_file": "models/approach_a_linear_regression.joblib",
+        "refit_rows": 35700,
+        "refit_first_week": "2011-08-01",
+        "refit_last_week": "2024-12-23",
+        "champion": false,
+        "encoded_feature_names": [
+          "categorical__neighborhood_Back Bay",
+          "categorical__neighborhood_Beacon Hill",
+          "categorical__neighborhood_Charlestown",
+          "categorical__neighborhood_Dorchester",
+          "categorical__neighborhood_Downtown / Financial District",
+          "categorical__neighborhood_East Boston",
+          "categorical__neighborhood_Fenway / Kenmore / Audubon Circle / Longwood",
+          "categorical__neighborhood_Greater Mattapan",
+          "categorical__neighborhood_Hyde Park",
+          "categorical__neighborhood_Jamaica Plain",
+          "categorical__neighborhood_Mission Hill",
+          "categorical__neighborhood_Roslindale",
+          "categorical__neighborhood_Roxbury",
+          "categorical__neighborhood_South Boston / South Boston Waterfront",
+          "categorical__neighborhood_South End",
+          "categorical__neighborhood_West Roxbury",
+          "categorical__category_street_cleaning",
+          "categorical__category_missed_waste_collection",
+          "numeric__lag_1",
+          "numeric__lag_2",
+          "numeric__lag_3",
+          "numeric__lag_4",
+          "numeric__rolling_mean_2",
+          "numeric__rolling_mean_4",
+          "numeric__change_1",
+          "numeric__month_sin",
+          "numeric__month_cos",
+          "numeric__week_of_year_sin",
+          "numeric__week_of_year_cos"
+        ]
+      },
+      "random_forest": {
+        "run_id": "A_random_forest_09",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": null,
+          "min_samples_leaf": 10
+        },
+        "validation_mae": 5.655985876248802,
+        "validation_rmse": 8.793729584599237,
+        "model_file": "models/approach_a_random_forest.joblib",
+        "refit_rows": 35700,
+        "refit_first_week": "2011-08-01",
+        "refit_last_week": "2024-12-23",
+        "champion": true,
+        "encoded_feature_names": [
+          "categorical__neighborhood_Allston / Brighton",
+          "categorical__neighborhood_Back Bay",
+          "categorical__neighborhood_Beacon Hill",
+          "categorical__neighborhood_Charlestown",
+          "categorical__neighborhood_Dorchester",
+          "categorical__neighborhood_Downtown / Financial District",
+          "categorical__neighborhood_East Boston",
+          "categorical__neighborhood_Fenway / Kenmore / Audubon Circle / Longwood",
+          "categorical__neighborhood_Greater Mattapan",
+          "categorical__neighborhood_Hyde Park",
+          "categorical__neighborhood_Jamaica Plain",
+          "categorical__neighborhood_Mission Hill",
+          "categorical__neighborhood_Roslindale",
+          "categorical__neighborhood_Roxbury",
+          "categorical__neighborhood_South Boston / South Boston Waterfront",
+          "categorical__neighborhood_South End",
+          "categorical__neighborhood_West Roxbury",
+          "categorical__category_pothole_repair",
+          "categorical__category_street_cleaning",
+          "categorical__category_missed_waste_collection",
+          "numeric__lag_1",
+          "numeric__lag_2",
+          "numeric__lag_3",
+          "numeric__lag_4",
+          "numeric__rolling_mean_2",
+          "numeric__rolling_mean_4",
+          "numeric__change_1",
+          "numeric__month_sin",
+          "numeric__month_cos",
+          "numeric__week_of_year_sin",
+          "numeric__week_of_year_cos"
+        ]
+      },
+      "gradient_boosting": {
+        "run_id": "A_gradient_boosting_08",
+        "params": {
+          "n_estimators": 200,
+          "learning_rate": 0.1,
+          "max_depth": 3
+        },
+        "validation_mae": 5.708213636636293,
+        "validation_rmse": 8.924859362538294,
+        "model_file": "models/approach_a_gradient_boosting.joblib",
+        "refit_rows": 35700,
+        "refit_first_week": "2011-08-01",
+        "refit_last_week": "2024-12-23",
+        "champion": false,
+        "encoded_feature_names": [
+          "categorical__neighborhood_Allston / Brighton",
+          "categorical__neighborhood_Back Bay",
+          "categorical__neighborhood_Beacon Hill",
+          "categorical__neighborhood_Charlestown",
+          "categorical__neighborhood_Dorchester",
+          "categorical__neighborhood_Downtown / Financial District",
+          "categorical__neighborhood_East Boston",
+          "categorical__neighborhood_Fenway / Kenmore / Audubon Circle / Longwood",
+          "categorical__neighborhood_Greater Mattapan",
+          "categorical__neighborhood_Hyde Park",
+          "categorical__neighborhood_Jamaica Plain",
+          "categorical__neighborhood_Mission Hill",
+          "categorical__neighborhood_Roslindale",
+          "categorical__neighborhood_Roxbury",
+          "categorical__neighborhood_South Boston / South Boston Waterfront",
+          "categorical__neighborhood_South End",
+          "categorical__neighborhood_West Roxbury",
+          "categorical__category_pothole_repair",
+          "categorical__category_street_cleaning",
+          "categorical__category_missed_waste_collection",
+          "numeric__lag_1",
+          "numeric__lag_2",
+          "numeric__lag_3",
+          "numeric__lag_4",
+          "numeric__rolling_mean_2",
+          "numeric__rolling_mean_4",
+          "numeric__change_1",
+          "numeric__month_sin",
+          "numeric__month_cos",
+          "numeric__week_of_year_sin",
+          "numeric__week_of_year_cos"
+        ]
+      }
+    }
+  },
+  "approach_b": {
+    "approach": "B_citywide_allocation",
+    "selection_metric": "mae",
+    "selection_resolution": "neighborhood/category/week, after allocation",
+    "citywide_input_columns": [
+      "category",
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_4",
+      "rolling_mean_2",
+      "rolling_mean_4",
+      "change_1",
+      "month_sin",
+      "month_cos",
+      "week_of_year_sin",
+      "week_of_year_cos"
+    ],
+    "inputs": {
+      "features_csv_sha256": "735bf6ea92bd02e0ed1e03adaceeef624728fd1a48ed61b29543c9969ace3902",
+      "weekly_counts_csv_sha256": "b8dd76fe06536cdd1a71d83721d8fbdd0b120770bb5afa771a9587d0367f073d"
+    },
+    "validation_stage": {
+      "share_fit_first_week": "2011-07-04",
+      "share_fit_last_week": "2022-12-19"
+    },
+    "configurations_tried": 18,
+    "champion": {
+      "run_id": "B_gradient_boosting_08",
+      "family": "gradient_boosting",
+      "validation_mae": 6.457704946706528
+    },
+    "selected": {
+      "linear_regression": {
+        "run_id": "B_linear_regression_01",
+        "params": {},
+        "validation_mae": 6.547067748908408,
+        "validation_rmse": 10.011576319824037,
+        "model_file": "models/approach_b_linear_regression.joblib",
+        "refit_rows": 2100,
+        "refit_first_week": "2011-08-01",
+        "refit_last_week": "2024-12-23",
+        "share_fit_first_week": "2011-07-04",
+        "share_fit_last_week": "2024-12-23",
+        "champion": false
+      },
+      "random_forest": {
+        "run_id": "B_random_forest_04",
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 10,
+          "min_samples_leaf": 2
+        },
+        "validation_mae": 6.4830489924296195,
+        "validation_rmse": 10.001274391254725,
+        "model_file": "models/approach_b_random_forest.joblib",
+        "refit_rows": 2100,
+        "refit_first_week": "2011-08-01",
+        "refit_last_week": "2024-12-23",
+        "share_fit_first_week": "2011-07-04",
+        "share_fit_last_week": "2024-12-23",
+        "champion": false
+      },
+      "gradient_boosting": {
+        "run_id": "B_gradient_boosting_08",
+        "params": {
+          "n_estimators": 200,
+          "learning_rate": 0.1,
+          "max_depth": 3
+        },
+        "validation_mae": 6.457704946706528,
+        "validation_rmse": 9.97702145871854,
+        "model_file": "models/approach_b_gradient_boosting.joblib",
+        "refit_rows": 2100,
+        "refit_first_week": "2011-08-01",
+        "refit_last_week": "2024-12-23",
+        "share_fit_first_week": "2011-07-04",
+        "share_fit_last_week": "2024-12-23",
+        "champion": true
+      }
+    }
+  }
+}

@@ -1,5 +1,12 @@
 .env
 .cursor
 .venv
-data/raw/*.csv
 .DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+# Raw and generated data (never commit)
+data/raw/*
+data/processed/
+# Generated model artifacts
+models/*.joblib

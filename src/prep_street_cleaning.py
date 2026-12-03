@@ -7,7 +7,6 @@ from zipfile import ZipFile
 
 case_types = {"Requests for Street Cleaning"}
 excluded_columns = {
-    "case_enquiry_id",
     "sla_target_dt",
     "on_time",
     "case_status",
