@@ -52,7 +52,29 @@ APPROACH_B_VALIDATION_METRICS_PATH = METRICS_DIR / "approach_b_validation_metric
 APPROACH_B_VALIDATION_BY_CATEGORY_PATH = METRICS_DIR / "approach_b_validation_by_category.csv"
 APPROACH_B_VALIDATION_BY_NEIGHBORHOOD_PATH = METRICS_DIR / "approach_b_validation_by_neighborhood.csv"
 APPROACH_COMPARISON_PATH = METRICS_DIR / "approach_comparison_validation.csv"
+# Held-out evaluation on the 2025 test year (src.evaluate).
+TEST_PREDICTIONS_PATH = PREDICTIONS_DIR / "test_predictions.csv"
+TEST_METRICS_PATH = METRICS_DIR / "test_metrics.csv"
+TEST_METRICS_BY_CATEGORY_PATH = METRICS_DIR / "test_metrics_by_category.csv"
+TEST_METRICS_BY_NEIGHBORHOOD_PATH = METRICS_DIR / "test_metrics_by_neighborhood.csv"
+TEST_METRICS_CITYWIDE_PATH = METRICS_DIR / "test_metrics_citywide.csv"
+TEST_COMPARISON_PATH = METRICS_DIR / "test_comparison.csv"
 
+# Extra check on 2026 legacy-system records (src.evaluate_2026). The raw exports are not
+# tracked in Git; download them from SOURCE_URL into data/raw/.
+LEGACY_2026_PATH = REPO_ROOT / "data" / "raw" / "2026.csv"
+NEW_SYSTEM_PATH = REPO_ROOT / "data" / "raw" / "new_system.csv"
+# New-system service names that continue our categories. Street cleaning has no clean match.
+NEW_SYSTEM_SERVICE_NAMES = {
+    "pothole_repair": "Pothole",
+    "missed_waste_collection": "Missed Waste Pick-up",
+}
+VOLUME_REFERENCE_YEARS = range(2019, 2026)
+EVAL_2026_PREDICTIONS_PATH = PREDICTIONS_DIR / "eval_2026_predictions.csv"
+EVAL_2026_METRICS_PATH = METRICS_DIR / "eval_2026_metrics.csv"
+EVAL_2026_BY_CATEGORY_PATH = METRICS_DIR / "eval_2026_by_category.csv"
+EVAL_2026_CITYWIDE_PATH = METRICS_DIR / "eval_2026_citywide.csv"
+EVAL_2026_VOLUME_CHECK_PATH = METRICS_DIR / "eval_2026_volume_check.csv"
 
 def approach_b_model_path(family: str) -> Path:
     return MODELS_DIR / f"approach_b_{family}.joblib"
