@@ -137,7 +137,7 @@
           "min_samples_leaf": 10
         },
         "validation_mae": 5.655985876248802,
-        "validation_rmse": 8.793729584599237,
+        "validation_rmse": 8.793729584599236,
         "model_file": "models/approach_a_random_forest.joblib",
         "refit_rows": 35700,
         "refit_first_week": "2011-08-01",
@@ -281,7 +281,7 @@
           "min_samples_leaf": 2
         },
         "validation_mae": 6.4830489924296195,
-        "validation_rmse": 10.001274391254725,
+        "validation_rmse": 10.001274391254723,
         "model_file": "models/approach_b_random_forest.joblib",
         "refit_rows": 2100,
         "refit_first_week": "2011-08-01",

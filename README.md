@@ -8,6 +8,9 @@ The main result uses 2011–2025. Models are chosen on 2023–2024 and scored on
 
 On the 2025 test year, requests per neighborhood, category, and week:
 
+Approach A - Neighborhood (Local)
+Approach B - Citywide, then using fixed partition on certain neighborhoods.
+
 | Model | MAE |
 | --- | ---: |
 | Approach A, random forest (champion) | 5.43 |
